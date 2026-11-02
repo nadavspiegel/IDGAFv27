@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Second gate: checks everything being pushed, in case someone committed with --no-verify.
+root="$(git rev-parse --show-toplevel)"
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [[ "$local_sha" =~ ^0+$ ]] && continue                       # branch deletion
+  if [[ "$remote_sha" =~ ^0+$ ]]; then
+    python3 "$root/tools/idgaf_lint.py" --all || exit 1        # new branch: check everything
+  else
+    python3 "$root/tools/idgaf_lint.py" --range "$remote_sha..$local_sha" || exit 1
+  fi
+done

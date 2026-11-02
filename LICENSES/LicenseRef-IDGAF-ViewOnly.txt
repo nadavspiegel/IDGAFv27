@@ -1,0 +1,19 @@
+IDGAFv27 VIEW-ONLY ZONE
+
+Copyright (c) 2026 Nadav Spiegel. All rights reserved, except as follows.
+
+You may: read this code; clone it; compile, run and modify it locally on
+hardware you control, solely to evaluate, test, audit or verify it; and quote
+reasonable excerpts with attribution in reviews, security or bug reports,
+academic work or criticism.
+
+You may not: use it or any modification of it in production or in any product
+or service (including hosted/network services); distribute, publish or
+sublicense it or any modification of it (except such excerpts); use it to train
+machine-learning models; or remove any copyright, license or SPDX notice.
+
+Local modifications stay local. Delete your copies when you are done.
+Other rights: only by written agreement signed by the Author.
+Full terms: LICENSE.md, Section 3A.
+
+[HUMMUS] Touch, don't take.

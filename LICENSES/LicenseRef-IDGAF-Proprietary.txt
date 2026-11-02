@@ -1,0 +1,16 @@
+IDGAFv27 PROPRIETARY ZONE
+
+Copyright (c) 2026 Nadav Spiegel. All rights reserved.
+
+No license is granted to copy, modify, distribute, run, compile, link,
+sublicense, or use for training machine-learning models any file or snippet
+carrying the identifier LicenseRef-IDGAF-Proprietary.
+
+You may read it. Where hosted on GitHub, you receive only the rights GitHub's
+Terms of Service require for public repositories (viewing and forking within
+GitHub). Publication is not a license, an abandonment, or an invitation.
+
+Rights may be obtained only by a written agreement signed by the Author
+(USD 20 per line). Full terms: LICENSE.md, Section 3.
+
+[HUMMUS] Do not touch it. It is mine.

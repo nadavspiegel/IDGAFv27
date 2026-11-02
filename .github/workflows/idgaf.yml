@@ -1,0 +1,14 @@
+# Third gate: hooks are local and can be skipped. CI can't be.
+# Make this a required status check on main (Settings → Branches → branch protection).
+name: idgaf-lint
+on: [push, pull_request]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 tools/idgaf_lint.py --all
+      - run: pip install reuse && reuse lint

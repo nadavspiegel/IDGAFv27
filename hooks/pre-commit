@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Blocks commits containing private code, unlabeled files, or files past their line limit.
+# Install once per clone:  git config core.hooksPath hooks
+exec python3 "$(git rev-parse --show-toplevel)/tools/idgaf_lint.py" --staged

@@ -1,0 +1,30 @@
+# idgaf-lint config: the rules that keep private code private.
+# Edit the paths and limits. Don't edit the rules to make a failing push pass.
+
+[private]
+# Files matching these paths must NEVER be committed (your proprietary infrastructure).
+paths = [
+  "private/**",
+  "infra/secret/**",
+  "*.env",
+]
+# Any line containing one of these strings blocks the commit.
+# Mark private code in your local tree with them so it can't leak by accident.
+markers = [
+  "IDGAF-PRIVATE",
+  "LicenseRef-IDGAF-Private",
+  "DO-NOT-PUBLISH",
+]
+
+# "Nothing past line 300": a file matching the path may not grow past max_lines.
+# Add one block per boundary you want.
+[[line_limits]]
+path = "core/**"
+max_lines = 300
+reason = "PROPRIETARY Zone boundary: anything past 300 belongs in the private repo"
+
+[zones]
+require_label = true
+allowed = ["LicenseRef-IDGAF-Proprietary", "LicenseRef-IDGAF-ViewOnly", "AGPL-3.0-only", "MIT"]
+# Upstream licenses of third-party code you vendor (Section 6 of LICENSE.md):
+third_party = ["Apache-2.0", "BSD-3-Clause", "BSD-2-Clause", "ISC"]

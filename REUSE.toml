@@ -1,0 +1,32 @@
+# Zone map by directory (LICENSE.md §2.1(c)). File headers and snippet tags override this.
+version = 1
+
+[[annotations]]
+path = "core/**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Nadav Spiegel"
+SPDX-License-Identifier = "LicenseRef-IDGAF-Proprietary"
+
+[[annotations]]
+path = "showcase/**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Nadav Spiegel"
+SPDX-License-Identifier = "LicenseRef-IDGAF-ViewOnly"
+
+[[annotations]]
+path = "server/**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Nadav Spiegel"
+SPDX-License-Identifier = "AGPL-3.0-only"
+
+[[annotations]]
+path = "lib/**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Nadav Spiegel"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["evidence/**", "README.md", "robots.txt", "PROVENANCE.md", "LICENSE-BUILDER.md", ".idgaf-lint.toml", "tools/**", "hooks/**", ".github/**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Nadav Spiegel"
+SPDX-License-Identifier = "MIT"
